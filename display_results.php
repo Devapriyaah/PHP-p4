@@ -1,5 +1,5 @@
 <?php
-    // get the data from the form
+    $error_message = "";
     $investment = $_POST['investment'];
     $interest_rate = $_POST['interest_rate'];
     $years = $_POST['years'];
